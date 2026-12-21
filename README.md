@@ -4,9 +4,7 @@ Cây thông Noel bằng hạt ánh sáng, điều khiển bằng cử chỉ tay 
 
 ## Preview
 
-<video src="./preview.mp4" controls width="100%">
-  Trình duyệt của bạn không hỗ trợ video HTML5.
-</video>
+[Xem video preview](./preview.mp4)
 
 ## Yêu cầu
 
