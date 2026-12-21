@@ -63,7 +63,7 @@ git init
 git add noel-camera.html README.md
 git commit -m "Phiên bản đầu tiên"
 git branch -M main
-git remote add origin https://github.com/<ten-tai-khoan>/<ten-repo>.git
+git remote add origin https://github.com/NgLoi666/ChristmasTree.git
 git push -u origin main
 ```
 
