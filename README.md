@@ -2,6 +2,12 @@
 
 Cây thông Noel bằng hạt ánh sáng, điều khiển bằng cử chỉ tay qua camera. Toàn bộ dự án nằm trong `noel-camera.html`, không cần cài thư viện hay build.
 
+## Preview
+
+<video src="./preview.mp4" controls width="100%">
+  Trình duyệt của bạn không hỗ trợ video HTML5.
+</video>
+
 ## Yêu cầu
 
 - Chrome hoặc Edge bản mới
