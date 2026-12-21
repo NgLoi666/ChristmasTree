@@ -11,8 +11,6 @@ Cây thông Noel bằng hạt ánh sáng, điều khiển bằng cử chỉ tay 
 
 ## Tải về bằng git
 
-Thay `<ten-tai-khoan>` và `<ten-repo>` bằng thông tin repo của dự án.
-
 ```bash
 git clone https://github.com/NgLoi666/ChristmasTree.git
 cd ChristmasTree
