@@ -2,10 +2,6 @@
 
 Cây thông Noel bằng hạt ánh sáng, điều khiển bằng cử chỉ tay qua camera. Toàn bộ dự án nằm trong `noel-camera.html`, không cần cài thư viện hay build.
 
-## Preview
-
-[Xem video preview](./preview.mp4)
-
 ## Yêu cầu
 
 - Chrome hoặc Edge bản mới
@@ -15,9 +11,11 @@ Cây thông Noel bằng hạt ánh sáng, điều khiển bằng cử chỉ tay 
 
 ## Tải về bằng git
 
+Thay `<ten-tai-khoan>` và `<ten-repo>` bằng thông tin repo của dự án.
+
 ```bash
-git clone https://github.com/NgLoi666/ChristmasTree.git
-cd ChristmasTree
+git clone https://github.com/<ten-tai-khoan>/<ten-repo>.git
+cd <ten-repo>
 ```
 
 ## Chạy
@@ -67,7 +65,7 @@ git init
 git add noel-camera.html README.md
 git commit -m "Phiên bản đầu tiên"
 git branch -M main
-git remote add origin https://github.com/NgLoi666/ChristmasTree.git
+git remote add origin https://github.com/<ten-tai-khoan>/<ten-repo>.git
 git push -u origin main
 ```
 
@@ -83,4 +81,4 @@ git push
 
 - **Camera không bật:** mở qua `http://localhost`, kiểm tra quyền camera của trình duyệt và đóng ứng dụng khác đang dùng camera.
 - **Không nhận diện được tay:** kiểm tra mạng, đứng nơi đủ sáng, đưa cả bàn tay vào khung hình.
-- **Giật, chậm:** đóng bớt tab, hoặc giảm số hạt `N` trong file (mặc định `5200`).
+- **Giật, chậm:** đóng bớt tab, hoặc giảm số hạt `N` trong file (mặc định `9000` trên máy tính).
